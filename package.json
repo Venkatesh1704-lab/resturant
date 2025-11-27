@@ -1,0 +1,34 @@
+{
+  "name": "@koadz/resturant_11",
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "./",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.es.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@koadz/brik-wrapper": "1.0.8",
+    "@koadz/core": "1.0.5",
+    "@koadz/playground": "1.3.37",
+    "@originjs/vite-plugin-federation": "1.3.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@eslint/json": "^0.9.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react": "^7.37.3",
+    "globals": "^15.14.0",
+    "vite": "^5.3.1"
+  },
+  "author": "venkatesh <venkatesh.u@arithaconsulting.com>"
+}

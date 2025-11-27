@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ml-configurations.s3.us-east-1.amazonaws.com/template/config.schema.json",
+  "root": true,
+  "brikId": "@koadz/resturant_11",
+  "version": "1.0.0",
+  "brikName": "@koadz/resturant_11",
+  "author": "venkatesh <venkatesh.u@arithaconsulting.com>",
+  "brikType": [
+    "generic"
+  ],
+  "published": false,
+  "categories": [
+    "basic"
+  ],
+  "build": {
+    "outDir": "dist"
+  },
+  "packageManager": "npm"
+}

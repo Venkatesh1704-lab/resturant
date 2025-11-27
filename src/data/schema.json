@@ -1,0 +1,352 @@
+{
+  "$schema": "https://ml-configurations.s3.us-east-1.amazonaws.com/template/project.schema.json",
+  "pages": [
+    {
+      "pageName": "Home",
+      "pageId": "",
+      "route": "/",
+      "data": [
+        {
+          "type": "grid",
+          "style": {},
+          "cols": [
+            {
+              "colspan": "12",
+              "style": {},
+              "colData": [
+                {
+  "brikId": "@koadz/restaurant-hero",
+  "brikName": "Restaurant Hero", 
+  "type": "brik",
+  "editorId": "restaurant-editor-123",
+  "version": "1.0.0",
+  "editable": true,
+  "data": [
+    {
+      "content": {
+        "value": "",
+        "label": "Background",
+        "type": "img", 
+        "for": "background",
+        "src": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8fDB8fHww&w=1000&q=80"
+      },
+      "style": {
+  "backgroundColor": "rgba(0, 0, 0, 0.4)",
+  "minHeight": "100vh",
+  "height": "auto",
+  "width": "100%",
+  "fit": "cover",
+  "backgroundRepeat": "no-repeat",
+  "backgroundSize": "cover",
+  "backgroundPosition": "center",
+  "margin": "0px",
+  "padding": "4rem 0rem"
+},
+
+      "id": "background",
+      "editable": true,
+      "display": "block"
+    },
+    {
+      "content": {
+        "value": "Italian Restaurant",
+        "label": "Headline",
+        "type": "text",
+        "for": "headline"
+      },
+      "style": {
+        "font": {
+          "color": "#FFFFFF",
+          "weight": "700",
+          "size": "35px",
+          "family": "Arial, sans-serif"
+        },
+        "margin": "0px 0px 0px 0px",
+        "padding": "0px 0px 0px 0px"
+        
+      },
+      "id": "headline", 
+      "editable": true,
+      "display": "block"
+    },
+     {
+      "content": {
+        "value": "Experience the true taste of Italy, crafted with passion and tradition.",
+        "label": "Subtext",
+        "type": "text",
+        "for": "subtext"
+      },
+      "style": {
+        "font": {
+          "color": "#FFFFFF",
+          "weight": "500",
+          "size": "20px",
+          "family": "Georgia, serif"
+        },
+        "margin": "0px 0px 0px 0px",
+        "padding": "0px 0px 10px 0px"
+        
+      },
+      "id": "subtext", 
+      "editable": true,
+      "display": "block"
+    },
+    {
+      "content": {
+        "value": [
+          "Spaghetti Carbonara",
+          "Margherita Pizza",
+          "Shrimp Scampi", 
+          "House Special Pasta"
+        ],
+        "label": "Dishes List",
+        "type": "list",
+        "for": "dishesList"
+      },
+      "style": {
+        "font": {
+          "color": "#FFFFFF", 
+          "weight": "500",
+          "size": "18px",
+          "family": "Arial, sans-serif"
+        },
+        "margin": "0px 0px 0px 0px",
+        "padding": "0px 0px 0px 0px"
+       
+      },
+      "id": "dishesList",
+      "editable": true,
+      "display": "block"
+    },
+    {
+      "content": {
+        "value": "Explore Menu",
+        "label": "Primary Button", 
+        "type": "button",
+        "for": "primaryButton",
+        "link": "/menu"
+      },
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "font": {
+          "color": "#000000",
+          "weight": "600",
+          "size": "18px",
+          "textAlign": "center",
+           "family": "Arial, sans-serif"
+        },
+        "border": {
+          "radius": "25px",
+          "size": "2px",
+          "color": "#FFFFFF"
+        },
+        "margin": "0px 0px 0px 0px",
+        "padding": "15px 15px 15px 15px",
+        "variant": "filled",
+        "width": "",
+        "height": "50px"
+      },
+      "id": "primaryButton",
+      "editable": true, 
+      "display": "block"
+    },
+    {
+      "content": {
+        "value": "Book Table",
+        "label": "Secondary Button",
+        "type": "button", 
+        "for": "secondaryButton",
+        "link": "/reservations"
+      },
+      "style": {
+        "backgroundColor": "transparent",
+        "font": {
+          "color": "white",
+          "weight": "600",
+          "size": "18px",
+          "textAlign": "center",
+           "family": "Arial, sans-serif"
+        },
+        "border": {
+          "radius": "25px",
+          "size": "2px",
+          "color": "white"
+        },
+        "margin": "0px 0px 0px 0px",
+        "padding": "15px 15px 15px 15px",
+        "variant": "filled",
+        "width": "",
+        "height": "50px"
+      },
+      "id": "secondaryButton",
+      "editable": true,
+      "display": "block"
+    },
+    {
+      "content": {
+      "value": [
+                          [
+                            {
+                              "value": "",
+                              "type": "img",
+                              "src": "https://images.unsplash.com/photo-1563612116625-3012372fccce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60",
+                              "label": "Image"
+                            }
+                          ],
+                          [
+                            {
+                              "value": "",
+                              "type": "img",
+                              "src": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60",
+                              "label": "Image"
+                            }
+                          ],
+                          [
+                            {
+                              "value": "",
+                              "type": "img",
+                              "src": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60",
+                              "label": "Image"
+                            }
+                          ],
+                          [
+                            {
+                              "value": "",
+                              "type": "img",
+                              "src": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGZvb2R8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60",
+                              "label": "Image"
+                            }
+                          ]
+                        ],
+        "defaultValue": [
+          {
+            "src": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+            "label": "Pasta Dish",
+            "type": "img"
+          }
+        ],
+        "label": "Image Collage",
+        "type": "custom",
+        "for": "imageCollage"
+      },
+      "groupStyles": [
+        {
+          "label": "Image",
+          "for": "img",
+          "border": {
+            "radius": "12px"
+          },
+          "fit": "cover",
+          "margin": "0px 0px 0px 0px",
+          "padding": "50px 50px 50px 50px"
+        }
+      ],
+      "id": "imageCollage",
+      "editable": true,
+      "display": "block"
+    }
+  ],
+  "settings": [
+    {
+      "type": "dropdown",
+      "value": "left",
+      "label": "Button Alignment", 
+      "options": [
+        "left",
+        "center", 
+        "end"
+      ]
+    },
+    {
+                      "id": "bgOverlay",
+                      "type": "boolean",
+                      "value": true,
+                      "label": "Background Overlay"
+                    },
+    {
+      "type": "dropdown", 
+      "value": "6:6",
+      "label": "Grid ratio",
+      "options": [
+        "6:6",
+        "4:8",
+        "3:9"
+      ]
+    },
+    {
+      "type": "dropdown",
+      "value": "right", 
+      "label": "Image Position",
+      "options": [
+        "left",
+        "right"
+      ]
+    }
+  ]
+}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "template": {
+    "id": "italian-restaurant",
+    "name": "Italian Restaurant",
+    "category": "Food & Dining",
+    "description": "Welcome to our authentic Italian restaurant"
+  },
+  "config": {
+    "theme": {
+      "scale": 1,
+      "fontSmoothing": true,
+      "focusRing": "auto",
+      "white": "#FFFFFF",
+      "black": "#000000",
+      "colors": {
+        "primary": [
+          "#FFF8F0",
+          "#FFEEDD",
+          "#FFE4CA",
+          "#FFD5B0",
+          "#FFC696",
+          "#FFB77C",
+          "#FFA862",
+          "#E59448",
+          "#CC803E",
+          "#B36C34"
+        ],
+        "secondary": [
+          "#8B4513",
+          "#7D3D11",
+          "#6F350F",
+          "#612D0D",
+          "#53250B",
+          "#451D09",
+          "#371507",
+          "#290D05",
+          "#1B0503",
+          "#0D0001"
+        ],
+        "tertiary": [
+          "#D4AF37",
+          "#C9A532",
+          "#BE9B2D",
+          "#B39128",
+          "#A88723",
+          "#9D7D1E",
+          "#927319",
+          "#876914",
+          "#7C5F0F",
+          "#71550A"
+        ]
+      }
+    },
+    "redux": {},
+    "pageSettings": {
+      "background": "#FFF8F0",
+      "margin": "0"
+    }
+  }
+}
